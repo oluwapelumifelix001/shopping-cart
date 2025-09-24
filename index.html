@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body style="margin: 100px;">
+    <div class="d-flex" style=" color: white; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; border: 3px solid green;">
+        <section class="col-6">
+            <img src="./images/Welcome.gif" alt="">
+        </section>
+        <section class="text-center col-6 " style="background-color:  #43cea2;">
+            <h2 class="text-center">Welcome to Flexy Shopping Cart</h1>
+            <p class="fs-4">Manage your products efficiently and effortlessly with our intuitive admin interface</p>
+            <input type="text" placeholder="Username" class="m-2 p-2 rounded border border-success col-7" id="name">  <br>
+            <input type="password" placeholder="Password" class="m-2 p-2 rounded border border-success col-7" id="password"> <br>
+            <button class="btn btn-light m-3 col-3" id="signup" onclick="signup()">
+                Sign Up
+            </button>
+        </section>
+    </div>
+</body>
+<script src="signup.js"></script>
+</html>

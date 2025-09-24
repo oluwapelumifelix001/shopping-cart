@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <style>
+        body {
+            min-height: 100vh;
+            background: linear-gradient(135deg, #ffffff 0%, #43cea2 100%);
+            background-attachment: fixed;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            overflow: hidden;
+        }
+        .container-fluid {
+            background: rgba(255,255,255,0.9);
+            box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.18);
+            border-radius: 20px;
+        }
+        .card_body {
+            transition: transform 0.2s, box-shadow 0.2s;
+            box-shadow: 0 4px 16px rgba(0,0,0,0.10);
+            background: linear-gradient(120deg, #43cea2 0%, #b6f5c9 100%);
+        }
+        .card_body:hover {
+            transform: translateY(-8px) scale(1.03);
+            box-shadow: 0 12px 32px rgba(67,206,162,0.18);
+        }
+        .btn-dark, .btn-primary {
+            background: linear-gradient(90deg, #43cea2 0%, #185a9d 100%);
+            border: none;
+        }
+        .btn-dark:hover, .btn-primary:hover {
+            background: linear-gradient(90deg, #185a9d 0%, #43cea2 100%);
+        }
+        .modal-content {
+            border-radius: 18px;
+        }
+    </style>
+
+</head>
+<body style="overflow: auto;">
+    <div class="col -lg-5 col-5 mt-3 mx-auto  container-fluid rounded-3 shadow p-1 mb-5  text-center">
+        <h3 style="color: #43cea2;">Flexy Express Admin</h3>
+            <input autofocus type="text" placeholder="Product Name" id="PName" class="col-10 mt-3"> <br>
+            <input type="number" placeholder="Quantity Available" id="Qty" class="col-10 mt-3"> <br>
+            <input type="number" placeholder="Price(₦ )" id="Price" class="col-10 mt-3"> <br>
+            <br>
+            <button class="btn btn-dark text-light col-10 mb-3" onclick="AddProduct()">Add Product</button>
+    </div>
+    <div id="ShowProduct" class="row">
+    </div>
+    <!-- Button trigger modal -->
+    <!-- <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal">
+        Launch demo modal
+    </button> -->
+
+    <!-- Modal -->
+    <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true" >
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="exampleModalLabel">Edit Product</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <input type="text" placeholder="Product Name" id="EditPName" class="col-10 mt-3" style="outline: none;"> <br>
+                    <input type="number" placeholder="Quantity Available" id="EditQty" class="col-10 mt-3"> <br>
+                    <input type="number" placeholder="Price(₦)" id="EditPrice" class="col-10 mt-3"> <br>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <button type="button" class="btn btn-primary" onclick="ActualEdit()" data-bs-toggle="modal" data-bs-target="#exampleModal">Save changes</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
